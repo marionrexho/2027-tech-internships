@@ -1,0 +1,11 @@
+[
+  {"name": "Airbnb", "system": "greenhouse", "slug": "airbnb"},
+  {"name": "Discord", "system": "greenhouse", "slug": "discord"},
+  {"name": "Figma", "system": "greenhouse", "slug": "figma"},
+  {"name": "Stripe", "system": "greenhouse", "slug": "stripe"},
+  {"name": "Palantir", "system": "lever", "slug": "palantir"},
+  {"name": "Match Group", "system": "lever", "slug": "matchgroup"},
+  {"name": "Linear", "system": "ashby", "slug": "linear"},
+  {"name": "Notion", "system": "ashby", "slug": "notion"},
+  {"name": "Ramp", "system": "ashby", "slug": "ramp"}
+]
