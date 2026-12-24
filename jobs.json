@@ -1,5 +1,13 @@
 [
  {
+  "company": "Snowflake",
+  "title": "Software Engineer Intern - Warsaw Security",
+  "location": "PL-Warsaw-Lixa C",
+  "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+  "posted": "2026-12-24",
+  "board": "ashby/snowflake"
+ },
+ {
   "company": "Commonwealth Fusion Systems",
   "title": "Intern - Fusion Technology Commercialization - Summer 2027",
   "location": "Milpitas, CA",
@@ -9,27 +17,27 @@
  },
  {
   "company": "Heron Power",
-  "title": "Intern, Electronics Design Engineer, Fall 2027",
+  "title": "Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028)",
   "location": "Scotts Valley",
   "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
   "posted": "2026-12-23",
   "board": "ashby/heron-power"
  },
  {
-  "company": "Heron Power",
-  "title": "Intern, Electronics Design Engineer, Spring 2028",
-  "location": "Scotts Valley",
-  "url": "https://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1",
+  "company": "Kepler Communications",
+  "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+  "location": "Toronto, Ontario",
+  "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
   "posted": "2026-12-23",
-  "board": "ashby/heron-power"
+  "board": "lever/kepler"
  },
  {
-  "company": "QuEra Computing",
-  "title": "Applied AI Engineer-Intern",
-  "location": "Boston, MA, USA",
-  "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+  "company": "Mistral AI",
+  "title": "Applied Scientist (Internship), EMEA",
+  "location": "Paris",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c",
   "posted": "2026-12-23",
-  "board": "greenhouse/queracomputinginc"
+  "board": "ashby/mistral.ai"
  },
  {
   "company": "REGENT",
@@ -40,6 +48,14 @@
   "board": "ashby/regent"
  },
  {
+  "company": "Rocket Lab",
+  "title": "Spacecraft Operations Automation Intern",
+  "location": "Auckland, NZ",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241098003",
+  "posted": "2026-12-23",
+  "board": "greenhouse/rocketlab"
+ },
+ {
   "company": "Samsung Research America",
   "title": "2027 Summer Intern, Agentic Browser Research Engineer",
   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
@@ -48,8 +64,40 @@
   "board": "greenhouse/samsungresearchamericainternship"
  },
  {
+  "company": "Samsung Research America",
+  "title": "2027 Summer Intern, Security Research Engineer (KNOX)",
+  "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+  "posted": "2026-12-23",
+  "board": "greenhouse/samsungresearchamericainternship"
+ },
+ {
+  "company": "SharkNinja",
+  "title": "Summer 2027 Electrical Engineering Intern (May to August)",
+  "location": "Needham, MA, United States",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
+  "posted": "2026-12-23",
+  "board": "greenhouse/sharkninjaoperatingllc"
+ },
+ {
   "company": "Woven",
-  "title": "Research Scientist (World Models), Vision AI Platform (Internship)",
+  "title": "Data Engineer, Arene (FY27 Internship)",
+  "location": "Tokyo",
+  "url": "https://jobs.lever.co/woven-by-toyota/53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3",
+  "posted": "2026-12-23",
+  "board": "lever/woven-by-toyota"
+ },
+ {
+  "company": "Woven",
+  "title": "Embedded Software Engineer, Arene (FY27 Internship)",
+  "location": "Tokyo",
+  "url": "https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc",
+  "posted": "2026-12-23",
+  "board": "lever/woven-by-toyota"
+ },
+ {
+  "company": "Woven",
+  "title": "Research Scientist (World Models), Vision AI Platform (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016",
   "posted": "2026-12-23",
@@ -97,7 +145,7 @@
  },
  {
   "company": "Woven",
-  "title": "Software Engineer, Backend & Frontend & Facility (Internship)",
+  "title": "Software Engineer, Backend & Frontend & Facility (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b",
   "posted": "2026-12-22",
@@ -121,7 +169,7 @@
  },
  {
   "company": "Heron Power",
-  "title": "Intern, Power Electronics Engineer, Fall 2027",
+  "title": "Intern, Power Electronics Engineer (Fall 2027, Spring/Summer 2028)",
   "location": "Scotts Valley",
   "url": "https://jobs.ashbyhq.com/heron-power/2289ac70-b237-4500-b429-76a725fdbb6a",
   "posted": "2026-12-21",
@@ -264,14 +312,6 @@
   "board": "ashby/shield"
  },
  {
-  "company": "Shield AI",
-  "title": "Summer 2027 - Flight Test Engineering Intern - 001",
-  "location": "Dallas, TX, US",
-  "url": "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f",
-  "posted": "2026-12-18",
-  "board": "ashby/shield"
- },
- {
   "company": "Superhuman",
   "title": "Software Engineer, Intern, Summer 2027",
   "location": "Hub - Berlin",
@@ -369,7 +409,7 @@
  },
  {
   "company": "Woven",
-  "title": "Robotics Electrical System Design Engineer, Robot PF Hardware (Internship)",
+  "title": "Robotics Electrical System Design Engineer, Robot PF Hardware (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
   "posted": "2026-12-17",
@@ -377,7 +417,7 @@
  },
  {
   "company": "Woven",
-  "title": "Robotics Mechanical Engineer, Robot PF Hardware (Internship)",
+  "title": "Robotics Mechanical Engineer, Robot PF Hardware (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/ab01e5d9-3959-4948-b942-3a42e53747c0",
   "posted": "2026-12-17",
@@ -577,7 +617,7 @@
  },
  {
   "company": "Woven",
-  "title": "Machine Learning Platform Engineer (Internship)",
+  "title": "Machine Learning Platform Engineer (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf",
   "posted": "2026-12-16",
@@ -585,7 +625,7 @@
  },
  {
   "company": "Woven",
-  "title": "Research Engineer, Applied Robot Learning (Internship)",
+  "title": "Research Engineer, Applied Robot Learning (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51",
   "posted": "2026-12-16",
@@ -593,7 +633,7 @@
  },
  {
   "company": "Woven",
-  "title": "Software Engineer, Applied Robot Learning (Internship)",
+  "title": "Software Engineer, Applied Robot Learning (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8",
   "posted": "2026-12-16",
@@ -787,7 +827,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
   "posted": "2026-12-11",
   "board": "greenhouse/cssmerge"
  },
@@ -795,7 +835,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
   "posted": "2026-12-11",
   "board": "greenhouse/cssmerge"
  },
@@ -1088,6 +1128,14 @@
   "board": "greenhouse/samsungresearchamericainternship"
  },
  {
+  "company": "Abridge",
+  "title": "Research Scientist Intern",
+  "location": "NYC Office",
+  "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+  "posted": "2026-12-08",
+  "board": "ashby/abridge"
+ },
+ {
   "company": "Ambiq",
   "title": "Analog Summer Intern",
   "location": "Austin, Texas, United States",
@@ -1249,7 +1297,7 @@
  },
  {
   "company": "Woven",
-  "title": "Software Engineer, Robot Platform Software (Internship)",
+  "title": "Software Engineer, Robot Platform Software (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa",
   "posted": "2026-12-07",
@@ -1626,14 +1674,14 @@
  {
   "company": "Wayve",
   "title": "Intern, Spatial AI",
-  "location": "Vancouver, Canada",
+  "location": "Office - Sunnyvale USA",
   "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
   "posted": "2026-12-01",
   "board": "ashby/wayve"
  },
  {
   "company": "Woven",
-  "title": "AI / ML Engineer, Digital Twin Platform (Internship)",
+  "title": "AI / ML Engineer, Digital Twin Platform (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8",
   "posted": "2026-12-01",
@@ -1882,16 +1930,16 @@
  {
   "company": "Lightmatter",
   "title": "Design Verification, Intern Summer 2027",
-  "location": "Boston, MA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
   "posted": "2026-11-24",
   "board": "greenhouse/lightmatter"
  },
  {
   "company": "Lightmatter",
   "title": "Design Verification, Intern Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+  "location": "Boston, MA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
   "posted": "2026-11-24",
   "board": "greenhouse/lightmatter"
  },
@@ -1953,7 +2001,7 @@
  },
  {
   "company": "Woven",
-  "title": "Junior ML Platform Engineer, AD (Internship)",
+  "title": "Junior ML Platform Engineer, AD (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
   "posted": "2026-11-24",
@@ -1961,7 +2009,7 @@
  },
  {
   "company": "Woven",
-  "title": "Machine Learning Engineer (Internship)",
+  "title": "Machine Learning Engineer (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
   "posted": "2026-11-24",
@@ -1969,7 +2017,7 @@
  },
  {
   "company": "Woven",
-  "title": "Machine Learning Engineer, Perception (Internship)",
+  "title": "Machine Learning Engineer, Perception (FY27 Internship)",
   "location": "Tokyo",
   "url": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
   "posted": "2026-11-24",
@@ -2649,14 +2697,6 @@
  },
  {
   "company": "Lightmatter",
-  "title": "Data & AI Platform, Intern - Summer 2027",
-  "location": "Boston, MA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008",
-  "posted": "2026-11-12",
-  "board": "greenhouse/lightmatter"
- },
- {
-  "company": "Lightmatter",
   "title": "Electrical Engineering Intern - Summer 2027",
   "location": "Boston, MA",
   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008",
@@ -2786,8 +2826,8 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+  "location": "Boston, MA; Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
   "posted": "2026-11-11",
   "board": "greenhouse/lightmatter"
  },
@@ -2802,8 +2842,8 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Boston, MA; Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
   "posted": "2026-11-11",
   "board": "greenhouse/lightmatter"
  },
@@ -2828,14 +2868,6 @@
   "title": "Package Layout Automation Internship - Summer 2027",
   "location": "Mountain View, CA",
   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473740008?gh_jid=5473740008",
-  "posted": "2026-11-11",
-  "board": "greenhouse/lightmatter"
- },
- {
-  "company": "Lightmatter",
-  "title": "Photonics Layout Intern - Summer 2027",
-  "location": "Boston, MA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5479611008?gh_jid=5479611008",
   "posted": "2026-11-11",
   "board": "greenhouse/lightmatter"
  },
@@ -2898,16 +2930,16 @@
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Hong Kong, Hong Kong",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
+  "location": "Singapore, Central, Singapore",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Singapore, Central, Singapore",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+  "location": "Hong Kong, Hong Kong",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
@@ -2938,7 +2970,7 @@
  {
   "company": "The Exploration Company",
   "title": "ECLSS V&V Engineer Intern",
-  "location": "Munich, Germany",
+  "location": "Munich",
   "url": "https://jobs.ashbyhq.com/the-exploration-company/ff522da9-87ba-4e4c-b6ee-7226c76583ba",
   "posted": "2026-11-11",
   "board": "ashby/the-exploration-company"
@@ -3002,16 +3034,16 @@
  {
   "company": "Addepar",
   "title": "Software Engineering Intern - Summer 2027",
-  "location": "Edinburgh, UK",
-  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
+  "location": "New York, NY",
+  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
   "posted": "2026-11-10",
   "board": "greenhouse/addepar1"
  },
  {
   "company": "Addepar",
   "title": "Software Engineering Intern - Summer 2027",
-  "location": "New York, NY",
-  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
+  "location": "Edinburgh, UK",
+  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
   "posted": "2026-11-10",
   "board": "greenhouse/addepar1"
  },
@@ -3174,14 +3206,6 @@
   "url": "https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e",
   "posted": "2026-11-09",
   "board": "ashby/illumio"
- },
- {
-  "company": "Lila Sciences",
-  "title": "Co-Op, IT/OT Security Analyst",
-  "location": "Cambridge, MA USA",
-  "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477308009",
-  "posted": "2026-11-09",
-  "board": "greenhouse/lilasciences"
  },
  {
   "company": "Lila Sciences",
@@ -4456,14 +4480,6 @@
   "board": "greenhouse/braze"
  },
  {
-  "company": "Heron Power",
-  "title": "Intern, Firmware Engineering",
-  "location": "Scotts Valley",
-  "url": "https://jobs.ashbyhq.com/heron-power/5dbf22e3-41ba-40de-b428-6fab9934d6da",
-  "posted": "2026-10-19",
-  "board": "ashby/heron-power"
- },
- {
   "company": "Inversion Space",
   "title": "Vehicle Software Engineer - Summer Internship 2027",
   "location": "Playa Vista, California, United States",
@@ -4898,7 +4914,7 @@
  {
   "company": "DoorDash",
   "title": "Software Engineer, Intern - Labs (Summer 2027)",
-  "location": "San Francisco, CA; Sunnyvale, CA",
+  "location": "San Francisco, CA",
   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
   "posted": "2026-10-08",
   "board": "greenhouse/doordashusa"
@@ -4950,14 +4966,6 @@
   "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
   "posted": "2026-10-08",
   "board": "greenhouse/tenstorrentuniversity"
- },
- {
-  "company": "Heron Power",
-  "title": "Intern, Power Electronics Controls Engineer (Spring /Summer 2027)",
-  "location": "Scotts Valley",
-  "url": "https://jobs.ashbyhq.com/heron-power/225d25cd-4b1a-4025-92bf-0624f2261862",
-  "posted": "2026-10-07",
-  "board": "ashby/heron-power"
  },
  {
   "company": "Marshall Wace",
@@ -5816,14 +5824,6 @@
   "board": "ashby/qumulo"
  },
  {
-  "company": "Relay",
-  "title": "Solutions Engineer Intern (Summer 2027 Opportunity)",
-  "location": "Raleigh, NC",
-  "url": "https://relaypro.com/careers/?gh_jid=8214334",
-  "posted": "2026-09-21",
-  "board": "greenhouse/relaypro"
- },
- {
   "company": "Acron Aviation",
   "title": "Software Engineer Intern - St. Pete Site",
   "location": "St Petersburg, FL",
@@ -5882,16 +5882,16 @@
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Tucson, AZ",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+  "location": "Chantilly, VA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Chantilly, VA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+  "location": "Tucson, AZ",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
@@ -7474,16 +7474,16 @@
  {
   "company": "DV Trading",
   "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-  "location": "New York",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
   "posted": "2026-08-10",
   "board": "greenhouse/dvtrading"
  },
  {
   "company": "DV Trading",
   "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-  "location": "London",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+  "location": "New York",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
   "posted": "2026-08-10",
   "board": "greenhouse/dvtrading"
  },
@@ -7625,7 +7625,7 @@
  },
  {
   "company": "Heron Power",
-  "title": "Intern, Automation Controls Engineer (Summer/Fall 2027)",
+  "title": "Intern, Automation Controls Engineer (Fall 2027)",
   "location": "Scotts Valley",
   "url": "https://jobs.ashbyhq.com/heron-power/93dd15fe-6c82-412b-a662-c14c75360f36",
   "posted": "2026-07-31",
@@ -7800,14 +7800,6 @@
   "board": "greenhouse/mwinternshipprogram"
  },
  {
-  "company": "Mistral AI",
-  "title": "Applied Scientist  (Internship)",
-  "location": "Paris",
-  "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e",
-  "posted": "2026-07-03",
-  "board": "ashby/mistral.ai"
- },
- {
   "company": "Bot Auto",
   "title": "Intern, Deep Learning Engineer",
   "location": "Houston, TX",
@@ -7862,14 +7854,6 @@
   "url": "https://jobs.lever.co/shopback-2/b216d68c-48b0-4fa5-8f1e-9e0375b993e1",
   "posted": "2026-06-22",
   "board": "lever/shopback-2"
- },
- {
-  "company": "Heron Power",
-  "title": "Intern, Power Electronics Engineer, Spring 2027",
-  "location": "Scotts Valley",
-  "url": "https://jobs.ashbyhq.com/heron-power/b220d7a4-19a9-416b-85cf-9dc8f9f46f40",
-  "posted": "2026-06-12",
-  "board": "ashby/heron-power"
  },
  {
   "company": "Institute of Foundation Models",
@@ -8025,7 +8009,7 @@
  },
  {
   "company": "Heron Power",
-  "title": "Intern, Power Electronics Engineer, Power Magnetics, Spring 2027",
+  "title": "Intern, Power Electronics Engineer, Power Magnetics, Summer 2027",
   "location": "Scotts Valley",
   "url": "https://jobs.ashbyhq.com/heron-power/3960bba4-6f5b-438a-bb84-10e6e370d0b1",
   "posted": "2026-02-24",
