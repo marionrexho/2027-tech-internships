@@ -2,7 +2,7 @@
 
 Open internships in software, data, AI, security, IT, hardware and robotics, pulled straight from company career pages. Every link goes to the employer's own posting.
 
-**1067 open tech internships** from 447 career pages checked. Last updated 2026-12-24.
+**1067 open tech internships** from 447 career pages checked. Last updated 2026-12-25.
 
 **[Get matched to more roles on StraightHire](https://straighthire.xyz/?utm_source=github&utm_medium=readme&utm_campaign=internships)** (made by the same person as this list)
 
@@ -113,10 +113,10 @@ Star this repo to find it again.
 | Atoms | AI Research Intern (PhD) | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980507002) |
 | Atoms | Electrical Engineering Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) |
 | Atoms | Electrical Engineering Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980582002) |
-| Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980509002) |
 | Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980589002) |
-| Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980588002) |
+| Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980509002) |
 | Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980508002) |
+| Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980588002) |
 | Atoms | Product Development Intern - Hardware Documentation | Nova Lima, BRA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) |
 | Atoms | Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics | Nova Lima, BRA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) |
 | Base Power | Electrical Engineering Intern | San Carlos, CA | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af) |
@@ -480,8 +480,8 @@ Star this repo to find it again.
 | Zoox | Information Technology & Applications Intern \[Summer 2027\] | Foster City, CA | 2026-11-02 | [Apply](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
 | Spaceium | Electrical Intern (Summer 27) | Ottawa, Canada | 2026-11-01 | [Apply](https://job-boards.greenhouse.io/spaceium/jobs/4475283009) |
 | Divergent Technologies | Summer 2027 Business Intelligence Intern | Torrance, California, United States | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
-| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
+| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
 | Stripe | PhD Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | Toyota Research Institute | Accelerated Science Intern, Machine Learning/Agentic AI | Cambridge, MA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) |
@@ -900,8 +900,8 @@ Star this repo to find it again.
 | SK hynix | SSD Firmware Development Engineer Intern | San Jose | 2026-08-31 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4387708009) |
 | Stripe | Software Engineer, Intern | London | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
 | Stripe | Software Engineer, Intern | Bucharest | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130807) |
-| Stripe | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
 | Stripe | Software Engineer, Intern (Summer) | Toronto | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
+| Stripe | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 2026-08-31 | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
 | Exa | Software Engineer, Intern | San Francisco, California | 2026-08-28 | [Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) |
 | Astera Labs | Applied AI Engineer Intern (Silicon Engineering) | San Jose, CA | 2026-08-27 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
 | Astera Labs | Hardware Design Engineer Intern | San Jose, CA | 2026-08-27 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728560005) |

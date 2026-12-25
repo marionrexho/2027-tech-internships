@@ -827,14 +827,6 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
-  "posted": "2026-12-11",
-  "board": "greenhouse/cssmerge"
- },
- {
-  "company": "Atoms",
-  "title": "MBA Technical Strategy and Operations Intern",
-  "location": "San Francisco, CA",
   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
   "posted": "2026-12-11",
   "board": "greenhouse/cssmerge"
@@ -843,7 +835,15 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980588002",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+  "posted": "2026-12-11",
+  "board": "greenhouse/cssmerge"
+ },
+ {
+  "company": "Atoms",
+  "title": "MBA Technical Strategy and Operations Intern",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980508002",
   "posted": "2026-12-11",
   "board": "greenhouse/atoms"
  },
@@ -851,7 +851,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980508002",
+  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980588002",
   "posted": "2026-12-11",
   "board": "greenhouse/atoms"
  },
@@ -3762,16 +3762,16 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
@@ -7122,16 +7122,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, Intern (Summer)",
-  "location": "San Francisco, Seattle, New York City",
-  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
   "posted": "2026-08-31",
   "board": "greenhouse/stripe"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, Intern (Summer)",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+  "location": "San Francisco, Seattle, New York City",
+  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
   "posted": "2026-08-31",
   "board": "greenhouse/stripe"
  },
