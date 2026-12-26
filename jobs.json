@@ -1,5 +1,13 @@
 [
  {
+  "company": "Astera Labs",
+  "title": "Product Applications Engineer Intern (Custom Silicon)",
+  "location": "San Jose, CA",
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
+  "posted": "2026-12-25",
+  "board": "greenhouse/asteraearlycareer2027"
+ },
+ {
   "company": "Snowflake",
   "title": "Software Engineer Intern - Warsaw Security",
   "location": "PL-Warsaw-Lixa C",
@@ -827,7 +835,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
   "posted": "2026-12-11",
   "board": "greenhouse/cssmerge"
  },
@@ -835,7 +843,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
   "posted": "2026-12-11",
   "board": "greenhouse/cssmerge"
  },
@@ -2826,6 +2834,14 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+  "posted": "2026-11-11",
+  "board": "greenhouse/lightmatter"
+ },
+ {
+  "company": "Lightmatter",
+  "title": "Analog Engineering Intern - Summer 2027",
   "location": "Boston, MA; Mountain View, CA",
   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
   "posted": "2026-11-11",
@@ -2836,14 +2852,6 @@
   "title": "Analog Engineering Intern - Summer 2027",
   "location": "Mountain View, CA",
   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-  "posted": "2026-11-11",
-  "board": "greenhouse/lightmatter"
- },
- {
-  "company": "Lightmatter",
-  "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
   "posted": "2026-11-11",
   "board": "greenhouse/lightmatter"
  },
@@ -2930,16 +2938,16 @@
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Singapore, Central, Singapore",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+  "location": "Hong Kong, Hong Kong",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Hong Kong, Hong Kong",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
+  "location": "Singapore, Central, Singapore",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
@@ -3034,16 +3042,16 @@
  {
   "company": "Addepar",
   "title": "Software Engineering Intern - Summer 2027",
-  "location": "New York, NY",
-  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
+  "location": "Edinburgh, UK",
+  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
   "posted": "2026-11-10",
   "board": "greenhouse/addepar1"
  },
  {
   "company": "Addepar",
   "title": "Software Engineering Intern - Summer 2027",
-  "location": "Edinburgh, UK",
-  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
+  "location": "New York, NY",
+  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
   "posted": "2026-11-10",
   "board": "greenhouse/addepar1"
  },
@@ -3206,14 +3214,6 @@
   "url": "https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e",
   "posted": "2026-11-09",
   "board": "ashby/illumio"
- },
- {
-  "company": "Lila Sciences",
-  "title": "Co-op, Software, Applied AI Platform Engineer",
-  "location": "San Francisco, CA USA",
-  "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
-  "posted": "2026-11-09",
-  "board": "greenhouse/lilasciences"
  },
  {
   "company": "Pivotal Aero",
@@ -3762,16 +3762,16 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
@@ -4022,14 +4022,6 @@
   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
   "posted": "2026-10-26",
   "board": "greenhouse/hivefinancialsystems"
- },
- {
-  "company": "Lila Sciences",
-  "title": "Co-Op, Automated Systems Engineer",
-  "location": "Cambridge, MA USA",
-  "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4462594009",
-  "posted": "2026-10-26",
-  "board": "greenhouse/lilasciences"
  },
  {
   "company": "Morph Labs",
@@ -5882,6 +5874,14 @@
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+  "posted": "2026-09-17",
+  "board": "greenhouse/rocketlab"
+ },
+ {
+  "company": "Rocket Lab",
+  "title": "Systems Engineering Intern Summer 2027",
   "location": "Chantilly, VA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
   "posted": "2026-09-17",
@@ -5892,14 +5892,6 @@
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Tucson, AZ",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-  "posted": "2026-09-17",
-  "board": "greenhouse/rocketlab"
- },
- {
-  "company": "Rocket Lab",
-  "title": "Systems Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
@@ -7122,16 +7114,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, Intern (Summer)",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+  "location": "San Francisco, Seattle, New York City",
+  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
   "posted": "2026-08-31",
   "board": "greenhouse/stripe"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, Intern (Summer)",
-  "location": "San Francisco, Seattle, New York City",
-  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
   "posted": "2026-08-31",
   "board": "greenhouse/stripe"
  },
@@ -7474,16 +7466,16 @@
  {
   "company": "DV Trading",
   "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-  "location": "London",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+  "location": "New York",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
   "posted": "2026-08-10",
   "board": "greenhouse/dvtrading"
  },
  {
   "company": "DV Trading",
   "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-  "location": "New York",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
   "posted": "2026-08-10",
   "board": "greenhouse/dvtrading"
  },
