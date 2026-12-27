@@ -2,7 +2,7 @@
 
 Open internships in software, data, AI, security, IT, hardware and robotics, pulled straight from company career pages. Every link goes to the employer's own posting.
 
-**1066 open tech internships** from 447 career pages checked. Last updated 2026-12-26.
+**1066 open tech internships** from 447 career pages checked. Last updated 2026-12-27.
 
 **[Get matched to more roles on StraightHire](https://straighthire.xyz/?utm_source=github&utm_medium=readme&utm_campaign=internships)** (made by the same person as this list)
 
@@ -480,10 +480,10 @@ Star this repo to find it again.
 | Zoox | Information Technology & Applications Intern \[Summer 2027\] | Foster City, CA | 2026-11-02 | [Apply](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
 | Spaceium | Electrical Intern (Summer 27) | Ottawa, Canada | 2026-11-01 | [Apply](https://job-boards.greenhouse.io/spaceium/jobs/4475283009) |
 | Divergent Technologies | Summer 2027 Business Intelligence Intern | Torrance, California, United States | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
-| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
-| Stripe | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
+| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | PhD Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
+| Stripe | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
 | Toyota Research Institute | Accelerated Science Intern, Machine Learning/Agentic AI | Cambridge, MA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) |
 | Zoox | PhD Software Engineer Intern, Autonomy Software \[Summer 2027\] | Foster City, CA | 2026-10-30 | [Apply](https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877) |
 | Zoox | Software Engineer Intern, Software Platforms & Product \[Summer 2027\] | Foster City, CA | 2026-10-30 | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
