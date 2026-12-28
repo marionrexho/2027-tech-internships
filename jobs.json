@@ -1,11 +1,43 @@
 [
  {
+  "company": "Woven",
+  "title": "Data Engineer, Data and Model Enablement (FY27 Internship)",
+  "location": "Tokyo",
+  "url": "https://jobs.lever.co/woven-by-toyota/75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8",
+  "posted": "2026-12-28",
+  "board": "lever/woven-by-toyota"
+ },
+ {
+  "company": "Woven",
+  "title": "Research Scientist, Foundation Model, Vision AI (FY27 Internship)",
+  "location": "Tokyo",
+  "url": "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6",
+  "posted": "2026-12-28",
+  "board": "lever/woven-by-toyota"
+ },
+ {
+  "company": "Woven",
+  "title": "Robotics Operations Engineer, Robot PF Software (FY27 Internship)",
+  "location": "Tokyo",
+  "url": "https://jobs.lever.co/woven-by-toyota/0be724fc-85ea-4dff-a511-e0ef69cd05f8",
+  "posted": "2026-12-28",
+  "board": "lever/woven-by-toyota"
+ },
+ {
   "company": "Astera Labs",
   "title": "Product Applications Engineer Intern (Custom Silicon)",
   "location": "San Jose, CA",
   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
   "posted": "2026-12-25",
   "board": "greenhouse/asteraearlycareer2027"
+ },
+ {
+  "company": "Woven",
+  "title": "ML Engineer, Offboard ML Behavior (FY27 Internship)",
+  "location": "Tokyo",
+  "url": "https://jobs.lever.co/woven-by-toyota/e2af2a7e-84af-4805-8813-ac94af948f45",
+  "posted": "2026-12-25",
+  "board": "lever/woven-by-toyota"
  },
  {
   "company": "Snowflake",
@@ -2938,16 +2970,16 @@
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Hong Kong, Hong Kong",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
+  "location": "Singapore, Central, Singapore",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Singapore, Central, Singapore",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+  "location": "Hong Kong, Hong Kong",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
@@ -3762,14 +3794,6 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-  "posted": "2026-10-30",
-  "board": "greenhouse/stripe"
- },
- {
-  "company": "Stripe",
-  "title": "Master's Machine Learning Engineer, Intern",
   "location": "Toronto",
   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "posted": "2026-10-30",
@@ -3777,9 +3801,9 @@
  },
  {
   "company": "Stripe",
-  "title": "PhD Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+  "title": "Master's Machine Learning Engineer, Intern",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
@@ -3788,6 +3812,14 @@
   "title": "PhD Machine Learning Engineer, Intern",
   "location": "San Francisco, New York City, Seattle",
   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+  "posted": "2026-10-30",
+  "board": "greenhouse/stripe"
+ },
+ {
+  "company": "Stripe",
+  "title": "PhD Machine Learning Engineer, Intern",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8328664",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
@@ -3934,14 +3966,6 @@
   "url": "https://jobs.lever.co/tri/dcc68e06-e6a6-4cb5-b0a9-282ab9c16dc8",
   "posted": "2026-10-29",
   "board": "lever/tri"
- },
- {
-  "company": "Two Six Technologies",
-  "title": "Systems Software Engineering Intern",
-  "location": "Arlington, Virginia",
-  "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
-  "posted": "2026-10-29",
-  "board": "greenhouse/twosixtechnologies"
  },
  {
   "company": "Allen Control Systems",
@@ -4718,14 +4742,6 @@
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
   "posted": "2026-10-13",
   "board": "greenhouse/andurilindustries"
- },
- {
-  "company": "Apex",
-  "title": "Mission Integration Engineer Internship (Spring or Summer 2027)",
-  "location": "Los Angeles",
-  "url": "https://jobs.ashbyhq.com/apex-technology-inc/be3c0535-d2e8-4129-855d-c79b23c0c68e",
-  "posted": "2026-10-13",
-  "board": "ashby/apex-technology-inc"
  },
  {
   "company": "Armadin",
@@ -5874,6 +5890,14 @@
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
+  "location": "Tucson, AZ",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+  "posted": "2026-09-17",
+  "board": "greenhouse/rocketlab"
+ },
+ {
+  "company": "Rocket Lab",
+  "title": "Systems Engineering Intern Summer 2027",
   "location": "Pasadena, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
   "posted": "2026-09-17",
@@ -5884,14 +5908,6 @@
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Chantilly, VA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-  "posted": "2026-09-17",
-  "board": "greenhouse/rocketlab"
- },
- {
-  "company": "Rocket Lab",
-  "title": "Systems Engineering Intern Summer 2027",
-  "location": "Tucson, AZ",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
