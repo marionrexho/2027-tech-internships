@@ -1,5 +1,29 @@
 [
  {
+  "company": "Astera Labs",
+  "title": "MRP Data Analyst Intern",
+  "location": "San Jose, CA",
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+  "posted": "2026-12-30",
+  "board": "greenhouse/asteraearlycareer2027"
+ },
+ {
+  "company": "Skydio",
+  "title": "Embedded Software Engineer Intern - Fall 2027",
+  "location": "San Mateo, California, United States",
+  "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+  "posted": "2026-12-30",
+  "board": "ashby/skydio"
+ },
+ {
+  "company": "Woven",
+  "title": "Software Engineer, Full Stack (Internship)",
+  "location": "Ann Arbor, MI",
+  "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
+  "posted": "2026-12-30",
+  "board": "lever/woven-by-toyota"
+ },
+ {
   "company": "Woven",
   "title": "Software Engineer, Embedded (Internship)",
   "location": "Ann Arbor, MI",
@@ -74,7 +98,7 @@
  {
   "company": "Commonwealth Fusion Systems",
   "title": "Intern - Fusion Technology Commercialization - Summer 2027",
-  "location": "Milpitas, CA",
+  "location": "Milpitas, CA or Devens, MA",
   "url": "https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a",
   "posted": "2026-12-23",
   "board": "lever/cfsenergy"
@@ -736,14 +760,6 @@
   "board": "greenhouse/lucidmotors"
  },
  {
-  "company": "Shield AI",
-  "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
-  "location": "Seattle, WA, US",
-  "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
-  "posted": "2026-12-15",
-  "board": "ashby/shield"
- },
- {
   "company": "Skydio",
   "title": "Camera Systems Engineering Intern - Summer 2027",
   "location": "San Mateo, California, United States",
@@ -899,7 +915,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980588002",
+  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980508002",
   "posted": "2026-12-11",
   "board": "greenhouse/atoms"
  },
@@ -907,7 +923,7 @@
   "company": "Atoms",
   "title": "MBA Technical Strategy and Operations Intern",
   "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980508002",
+  "url": "https://job-boards.greenhouse.io/atoms/jobs/8980588002",
   "posted": "2026-12-11",
   "board": "greenhouse/atoms"
  },
@@ -1520,14 +1536,6 @@
   "board": "lever/tri"
  },
  {
-  "company": "Celonis",
-  "title": "Intern AI & Management Consulting (Agentic Customer Journey)",
-  "location": "Madrid, Spain",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
-  "posted": "2026-12-02",
-  "board": "greenhouse/celonis"
- },
- {
   "company": "GoFundMe",
   "title": "Machine Learning Engineer Intern, Summer 2027",
   "location": "San Francisco, CA",
@@ -1800,14 +1808,6 @@
   "board": "lever/zoox"
  },
  {
-  "company": "Celonis",
-  "title": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
-  "location": "Madrid, Spain",
-  "url": "https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003",
-  "posted": "2026-11-27",
-  "board": "greenhouse/celonis"
- },
- {
   "company": "Atoms",
   "title": "Software Engineering Intern - 2027 Summer Term",
   "location": "San Francisco, CA",
@@ -1852,14 +1852,6 @@
   "title": "Software Engineering Internship, Test & Automation (Summer 2027)",
   "location": "Los Angeles",
   "url": "https://jobs.ashbyhq.com/apex-technology-inc/692bb497-59ba-44df-bacf-fffd2f7c6344",
-  "posted": "2026-11-25",
-  "board": "ashby/apex-technology-inc"
- },
- {
-  "company": "Apex",
-  "title": "Software Engineering, Flight Software Security (Summer 2027)",
-  "location": "Los Angeles",
-  "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915",
   "posted": "2026-11-25",
   "board": "ashby/apex-technology-inc"
  },
@@ -2850,16 +2842,16 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Boston, MA; Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
   "posted": "2026-11-11",
   "board": "greenhouse/lightmatter"
  },
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
+  "location": "Boston, MA; Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
   "posted": "2026-11-11",
   "board": "greenhouse/lightmatter"
  },
@@ -2954,16 +2946,16 @@
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Hong Kong, Hong Kong",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
+  "location": "Singapore, Central, Singapore",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
  {
   "company": "Schonfeld",
   "title": "2027 Software Engineering Intern",
-  "location": "Singapore, Central, Singapore",
-  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+  "location": "Hong Kong, Hong Kong",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
   "posted": "2026-11-11",
   "board": "greenhouse/schonfeld"
  },
@@ -3058,16 +3050,16 @@
  {
   "company": "Addepar",
   "title": "Software Engineering Intern - Summer 2027",
-  "location": "Edinburgh, UK",
-  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
+  "location": "New York, NY",
+  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
   "posted": "2026-11-10",
   "board": "greenhouse/addepar1"
  },
  {
   "company": "Addepar",
   "title": "Software Engineering Intern - Summer 2027",
-  "location": "New York, NY",
-  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
+  "location": "Edinburgh, UK",
+  "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
   "posted": "2026-11-10",
   "board": "greenhouse/addepar1"
  },
@@ -3778,14 +3770,6 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-  "posted": "2026-10-30",
-  "board": "greenhouse/stripe"
- },
- {
-  "company": "Stripe",
-  "title": "Master's Machine Learning Engineer, Intern",
   "location": "Toronto",
   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "posted": "2026-10-30",
@@ -3793,9 +3777,9 @@
  },
  {
   "company": "Stripe",
-  "title": "PhD Machine Learning Engineer, Intern",
+  "title": "Master's Machine Learning Engineer, Intern",
   "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
@@ -3804,6 +3788,14 @@
   "title": "PhD Machine Learning Engineer, Intern",
   "location": "Toronto",
   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+  "posted": "2026-10-30",
+  "board": "greenhouse/stripe"
+ },
+ {
+  "company": "Stripe",
+  "title": "PhD Machine Learning Engineer, Intern",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8328662",
   "posted": "2026-10-30",
   "board": "greenhouse/stripe"
  },
@@ -4126,14 +4118,6 @@
   "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
   "posted": "2026-10-23",
   "board": "ashby/scout-ai"
- },
- {
-  "company": "TELUS Digital",
-  "title": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
-  "location": "Vancouver",
-  "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
-  "posted": "2026-10-23",
-  "board": "ashby/telus-digital"
  },
  {
   "company": "Trace Labs",
@@ -4618,7 +4602,7 @@
  {
   "company": "SiTime",
   "title": "Co-op - Engineer I, ASIC Systems | 1830",
-  "location": "Ottawa",
+  "location": "Canada; Ottawa",
   "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4451161009",
   "posted": "2026-10-15",
   "board": "greenhouse/sitimecorporation"
@@ -4790,14 +4774,6 @@
   "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4743497005",
   "posted": "2026-10-13",
   "board": "greenhouse/inversionspace"
- },
- {
-  "company": "Muon Space",
-  "title": "Spacecraft Test Engineering Intern (Summer 2027)",
-  "location": "San Jose, CA",
-  "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
-  "posted": "2026-10-13",
-  "board": "greenhouse/muonspace"
  },
  {
   "company": "Simbe Robotics",
@@ -5760,14 +5736,6 @@
   "board": "greenhouse/castelioncorporation"
  },
  {
-  "company": "DV Trading",
-  "title": "Security Engineer Intern - Summer 2027",
-  "location": "London",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4736603005",
-  "posted": "2026-09-22",
-  "board": "greenhouse/dvtrading"
- },
- {
   "company": "Esri",
   "title": "Enterprise Business Intelligence Internship",
   "location": "Redlands, CA",
@@ -5865,14 +5833,6 @@
  },
  {
   "company": "Rocket Lab",
-  "title": "R&D Engineering Intern Summer 2027",
-  "location": "Albuquerque, NM",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7996576003",
-  "posted": "2026-09-17",
-  "board": "greenhouse/rocketlab"
- },
- {
-  "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Chantilly, VA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
@@ -5882,16 +5842,16 @@
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+  "location": "Tucson, AZ",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Tucson, AZ",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
@@ -6192,14 +6152,6 @@
   "board": "greenhouse/doordashusa"
  },
  {
-  "company": "Ekimetrics",
-  "title": "2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London",
-  "location": "London",
-  "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548",
-  "posted": "2026-09-14",
-  "board": "lever/ekimetrics"
- },
- {
   "company": "Figma",
   "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
   "location": "London, England",
@@ -6270,14 +6222,6 @@
   "url": "https://job-boards.greenhouse.io/didi/jobs/8198303",
   "posted": "2026-09-11",
   "board": "greenhouse/didi"
- },
- {
-  "company": "DV Trading",
-  "title": "Software Developer Intern - Summer 2027 (DV Equities)",
-  "location": "New York",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005",
-  "posted": "2026-09-11",
-  "board": "greenhouse/dvtrading"
  },
  {
   "company": "Artefact",
@@ -6424,14 +6368,6 @@
   "board": "greenhouse/dvtrading"
  },
  {
-  "company": "Hermeus",
-  "title": "Avionics Electrical Engineering Intern - Summer 2027",
-  "location": "Atlanta, GA",
-  "url": "https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462",
-  "posted": "2026-09-09",
-  "board": "lever/hermeus"
- },
- {
   "company": "Hex Technologies",
   "title": "Product Engineer Intern",
   "location": "San Francisco",
@@ -6502,14 +6438,6 @@
   "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
   "posted": "2026-09-09",
   "board": "ashby/saronic"
- },
- {
-  "company": "Allen Control Systems",
-  "title": "Computer Vision/Machine Learning Intern, 2027",
-  "location": "Austin, TX",
-  "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037",
-  "posted": "2026-09-08",
-  "board": "ashby/allen-control-systems"
  },
  {
   "company": "Artefact",
@@ -6601,7 +6529,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027",
+  "title": "Flight Operations & Airworthiness Engineering Intern - Fall 2027",
   "location": "Atlanta, GA",
   "url": "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf",
   "posted": "2026-09-08",
@@ -6857,7 +6785,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Mission Systems Engineering Intern - Spring/Summer 2027",
+  "title": "Mission Systems Engineering Intern - Summer 2027",
   "location": "Atlanta, GA",
   "url": "https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d",
   "posted": "2026-09-03",
@@ -6929,7 +6857,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
+  "title": "Structures Engineering Intern - Spring/Fall 2027",
   "location": "Los Angeles, CA",
   "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
   "posted": "2026-09-02",
@@ -6977,7 +6905,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Subsystem Test Engineering Intern - Spring/Summer 2027",
+  "title": "Subsystem Test Engineering Intern - Summer 2027",
   "location": "Atlanta, GA",
   "url": "https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c",
   "posted": "2026-09-01",
@@ -7458,16 +7386,16 @@
  {
   "company": "DV Trading",
   "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-  "location": "London",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+  "location": "New York",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
   "posted": "2026-08-10",
   "board": "greenhouse/dvtrading"
  },
  {
   "company": "DV Trading",
   "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-  "location": "New York",
-  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
   "posted": "2026-08-10",
   "board": "greenhouse/dvtrading"
  },
@@ -7730,16 +7658,16 @@
  {
   "company": "DRW",
   "title": "Software Developer Intern",
-  "location": "London",
-  "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+  "location": "Amsterdam",
+  "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
   "posted": "2026-07-13",
   "board": "greenhouse/drweng"
  },
  {
   "company": "DRW",
   "title": "Software Developer Intern",
-  "location": "Amsterdam",
-  "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
   "posted": "2026-07-13",
   "board": "greenhouse/drweng"
  },
@@ -8238,14 +8166,6 @@
   "url": "https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003",
   "posted": "2025-06-13",
   "board": "greenhouse/neuralink"
- },
- {
-  "company": "Point72",
-  "title": "Quantitative Research Intern (NLP)",
-  "location": "New York",
-  "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
-  "posted": "2025-05-31",
-  "board": "greenhouse/point72"
  },
  {
   "company": "Neuralink",
