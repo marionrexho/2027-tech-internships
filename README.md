@@ -2,7 +2,7 @@
 
 Open internships in software, data, AI, security, IT, hardware and robotics, pulled straight from company career pages. Every link goes to the employer's own posting.
 
-**1055 open tech internships** from 447 career pages checked. Last updated 2026-12-30.
+**1055 open tech internships** from 447 career pages checked. Last updated 2026-12-31.
 
 **[Get matched to more roles on StraightHire](https://straighthire.xyz/?utm_source=github&utm_medium=readme&utm_campaign=internships)** (made by the same person as this list)
 
@@ -10,6 +10,7 @@ Star this repo to find it again.
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- |
+| Samsung Research America | 2027 Summer Intern, AI Wireless Research | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | 2026-12-31 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) |
 | Astera Labs | MRP Data Analyst Intern | San Jose, CA | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | Skydio | Embedded Software Engineer Intern - Fall 2027 | San Mateo, California, United States | 2026-12-30 | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) |
 | Woven | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | 2026-12-30 | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
@@ -124,8 +125,8 @@ Star this repo to find it again.
 | Atoms | Electrical Engineering Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980582002) |
 | Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980509002) |
 | Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980589002) |
-| Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980508002) |
 | Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980588002) |
+| Atoms | MBA Technical Strategy and Operations Intern | San Francisco, CA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980508002) |
 | Atoms | Product Development Intern - Hardware Documentation | Nova Lima, BRA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) |
 | Atoms | Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics | Nova Lima, BRA | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) |
 | Base Power | Electrical Engineering Intern | San Carlos, CA | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af) |
@@ -255,8 +256,8 @@ Star this repo to find it again.
 | Bandwidth | Software Engineer Intern (Voice) - Summer 2027 | Raleigh, NC | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414444) |
 | Illumio | AI-Based Scale & Performance Test Automation Intern | Sunnyvale, California - HQ | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7) |
 | Illumio | Engineering Intern, Architecture Platform | Sunnyvale, California - HQ | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293) |
-| Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | Lightmatter | Design Verification, Intern Summer 2027 | Boston, MA | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
+| Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | Mistral AI | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Paris | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) |
 | Mistral AI | AI Scientist - Physics Models (Internship, Masters or Phd) | Paris | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) |
 | Neuralink | Electrical Test Engineer Intern | South San Francisco, California, United States | 2026-11-24 | [Apply](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) |
@@ -327,7 +328,6 @@ Star this repo to find it again.
 | Toyota Research Institute | Robotics Intern, Agentic Robotics | Cambridge, MA | 2026-11-17 | [Apply](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49) |
 | Warp Sciences | Member of Technical Staff Intern - Robotics Learning | South San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9) |
 | Anduril | 2027 Mission Operations Engineer Intern | Honolulu, Hawaii, United States; Washington, District of Columbia, United States | 2026-11-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007) |
-| ICONIQ Capital | 2027 Engineering Intern | San Francisco, CA | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060) |
 | Lunar Energy | Power Electronics Test Intern | Mountain View, CA | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/lunarenergy/jobs/6220078004) |
 | Minitab | Software Engineering Intern | State College, Pennsylvania, United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003) |
 | Reliable Robotics | Displays Engineer Intern (Summer 2027) | Mountain View, CA | 2026-11-16 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9) |
@@ -391,8 +391,8 @@ Star this repo to find it again.
 | Addepar | Data Engineering Intern - Summer 2027 | New York, NY | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910327002) |
 | Addepar | Data Projects Intern - Summer 2027 | Edinburgh, UK | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8935678002) |
 | Addepar | Portfolio Data Analyst Intern - Summer 2027 | Edinburgh, UK | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) |
-| Addepar | Software Engineering Intern - Summer 2027 | New York, NY | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927531002) |
 | Addepar | Software Engineering Intern - Summer 2027 | Edinburgh, UK | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) |
+| Addepar | Software Engineering Intern - Summer 2027 | New York, NY | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927531002) |
 | Anduril | 2027 Optical Payload Engineer Intern | Costa Mesa, California, United States | 2026-11-10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
 | Astranis | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) |
 | Celonis | Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern | Raleigh, US, North Carolina | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003) |
@@ -481,8 +481,8 @@ Star this repo to find it again.
 | Zoox | Information Technology & Applications Intern \[Summer 2027\] | Foster City, CA | 2026-11-02 | [Apply](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
 | Spaceium | Electrical Intern (Summer 27) | Ottawa, Canada | 2026-11-01 | [Apply](https://job-boards.greenhouse.io/spaceium/jobs/4475283009) |
 | Divergent Technologies | Summer 2027 Business Intelligence Intern | Torrance, California, United States | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
-| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
+| Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Stripe | PhD Machine Learning Engineer, Intern | Toronto | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | Stripe | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-10-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
 | Toyota Research Institute | Accelerated Science Intern, Machine Learning/Agentic AI | Cambridge, MA | 2026-10-30 | [Apply](https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495) |
@@ -638,8 +638,8 @@ Star this repo to find it again.
 | Artefact | R&D Intern - Fairness in Deep Learning - Paris | 9th arrondissement of Paris, 75009, Paris, France | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8870459002) |
 | Pure Storage | Software Engineer Intern (Summer 2027) | Santa Clara, California | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8249749) |
 | Relay | Value Engineering Intern (Summer 2027) | Raleigh, NC | 2026-10-06 | [Apply](https://relaypro.com/careers/?gh_jid=8245644) |
-| Sigma Computing | AI/ML PhD Intern (Summer 2027) | San Francisco, CA | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003) |
 | Sigma Computing | AI/ML PhD Intern (Summer 2027) | New York, New York | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003) |
+| Sigma Computing | AI/ML PhD Intern (Summer 2027) | San Francisco, CA | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003) |
 | Tenstorrent | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada) | Toronto, Ontario, Canada | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007) |
 | Tenstorrent | Hardware Intern - AI HW & SoC (Canada) | Ottawa, Ontario, Canada; Toronto, Ontario, Canada | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) |
 | Xsolla | AI-First Engineering Intern | Baku | 2026-10-06 | [Apply](https://jobs.lever.co/xsolla/b2615794-a2c1-4224-9d95-46a890f2a125) |
@@ -739,9 +739,9 @@ Star this repo to find it again.
 | Amperesand | Software Intern, Factory & Ops | Reno, Nevada, United States | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4409254009) |
 | Astera Labs | System Validation Engineer Intern (Vancouver) | San Jose, CA | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005) |
 | Rocket Lab | Electrical Engineering Intern Summer 2027 | Pasadena, CA | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
+| Rocket Lab | Systems Engineering Intern Summer 2027 | Pasadena, CA | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) |
 | Rocket Lab | Systems Engineering Intern Summer 2027 | Chantilly, VA | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
 | Rocket Lab | Systems Engineering Intern Summer 2027 | Tucson, AZ | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
-| Rocket Lab | Systems Engineering Intern Summer 2027 | Pasadena, CA | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) |
 | SharkNinja | Applied AI, Analytics & Data Science Intern Summer Opportunities (May-Aug 2027) | Miami, Florida, United States; Needham, MA, United States | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) |
 | SharkNinja | Engineering & Technology Co-op Spring Opportunities (Jan-Jun 2027) | Needham, MA, United States | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713854006) |
 | SharkNinja | Engineering & Technology Intern Summer Opportunities (May-Aug 2027) | Needham, MA, United States | 2026-09-17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713857006) |
@@ -933,8 +933,8 @@ Star this repo to find it again.
 | Veeva Systems | Intern Software Engineer (Summer 2027) | Massachusetts - Boston | 2026-08-13 | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
 | Veeva Systems | Intern Software Engineer (Summer 2027) | California - Pleasanton | 2026-08-13 | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) |
 | Atoms | ML PhD Software Engineer Intern | Multiple Locations Available | 2026-08-10 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8693034002) |
-| DV Trading | Software Engineer Intern - Summer 2027 (DV Commodities) | New York | 2026-08-10 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719119005) |
 | DV Trading | Software Engineer Intern - Summer 2027 (DV Commodities) | London | 2026-08-10 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719125005) |
+| DV Trading | Software Engineer Intern - Summer 2027 (DV Commodities) | New York | 2026-08-10 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4719119005) |
 | Palantir | Forward Deployed Software Engineer, Internship - Commercial | Seoul, South Korea | 2026-08-10 | [Apply](https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd) |
 | Axon | 2027 US Electrical Engineering Internship | Scottsdale, Arizona, United States | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003) |
 | The Nuclear Company | Spring 2027 Data Science Intern | Washington, DC | 2026-08-07 | [Apply](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383218008) |
@@ -967,8 +967,8 @@ Star this repo to find it again.
 | Virtu Financial | 2027 Internship - Software Engineer | Dublin, Ireland | 2026-07-20 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8551566002) |
 | Five Rings Capital | Summer Intern 2027 - Software Developer | New York | 2026-07-14 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008) |
 | Georgian Partners Growth | AI/ML Engineer Intern (2027) | Toronto Headquarters | 2026-07-14 | [Apply](https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab) |
-| DRW | Software Developer Intern | Amsterdam | 2026-07-13 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8020364) |
 | DRW | Software Developer Intern | London | 2026-07-13 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/7942281) |
+| DRW | Software Developer Intern | Amsterdam | 2026-07-13 | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8020364) |
 | Pylon | Member of Technical Staff, Intern | San Francisco | 2026-07-10 | [Apply](https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d) |
 | Marshall Wace | Technology Intern - 2027 - Singapore | Singapore | 2026-07-07 | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8608327002) |
 | Marshall Wace | Technology Intern - London - 2027 | London | 2026-07-07 | [Apply](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002) |
