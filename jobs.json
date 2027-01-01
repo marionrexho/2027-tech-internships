@@ -1688,22 +1688,6 @@
   "board": "ashby/rivianvw.tech"
  },
  {
-  "company": "Robinhood",
-  "title": "Enterprise Security Intern (Summer 2027)",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-  "posted": "2026-12-01",
-  "board": "greenhouse/robinhood"
- },
- {
-  "company": "Robinhood",
-  "title": "Software Engineering Intern, iOS (Summer 2027)",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-  "posted": "2026-12-01",
-  "board": "greenhouse/robinhood"
- },
- {
   "company": "Samsung Research America",
   "title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
@@ -3148,30 +3132,6 @@
   "title": "Embedded Software Engineering Intern (Summer)",
   "location": "North Kingstown, Rhode Island, USA",
   "url": "https://jobs.ashbyhq.com/REGENT/9f25824f-486e-4d3a-b444-116b474619d7",
-  "posted": "2026-11-10",
-  "board": "ashby/regent"
- },
- {
-  "company": "REGENT",
-  "title": "Mass Properties Engineering Intern (Summer)",
-  "location": "North Kingstown, Rhode Island, USA",
-  "url": "https://jobs.ashbyhq.com/REGENT/7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-  "posted": "2026-11-10",
-  "board": "ashby/regent"
- },
- {
-  "company": "REGENT",
-  "title": "Mission Software Engineering Intern (Summer)",
-  "location": "North Kingstown, Rhode Island, USA",
-  "url": "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-  "posted": "2026-11-10",
-  "board": "ashby/regent"
- },
- {
-  "company": "REGENT",
-  "title": "Modeling & Simulation Intern (Summer)",
-  "location": "North Kingstown, Rhode Island, USA",
-  "url": "https://jobs.ashbyhq.com/REGENT/bca4be90-229d-49c4-8424-44a15dd72b1c",
   "posted": "2026-11-10",
   "board": "ashby/regent"
  },
@@ -5834,14 +5794,6 @@
  {
   "company": "Rocket Lab",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
-  "posted": "2026-09-17",
-  "board": "greenhouse/rocketlab"
- },
- {
-  "company": "Rocket Lab",
-  "title": "Systems Engineering Intern Summer 2027",
   "location": "Chantilly, VA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
   "posted": "2026-09-17",
@@ -5852,6 +5804,14 @@
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Tucson, AZ",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+  "posted": "2026-09-17",
+  "board": "greenhouse/rocketlab"
+ },
+ {
+  "company": "Rocket Lab",
+  "title": "Systems Engineering Intern Summer 2027",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
   "posted": "2026-09-17",
   "board": "greenhouse/rocketlab"
  },
@@ -5966,14 +5926,6 @@
   "url": "https://jobs.lever.co/kitware/ff25a349-a362-45d2-b1e4-2487c1df4f75",
   "posted": "2026-09-16",
   "board": "lever/kitware"
- },
- {
-  "company": "Robinhood",
-  "title": "Security Risk Management Intern (Summer 2027)",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-  "posted": "2026-09-16",
-  "board": "greenhouse/robinhood"
  },
  {
   "company": "Toyota Research Institute",
